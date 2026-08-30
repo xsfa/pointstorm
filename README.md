@@ -1,3 +1,5 @@
+
+
 # pointstorm 🌩️
 
 Real-time embeddings for data on the move
@@ -33,6 +35,6 @@ kafka_embeddings.run()
 
 ### Steps
 
-1. Configure `examples/kafka/run_kafka.py`
-2. Run `python3 examples/kafka/run_kafka.py`
-3. Run `python3 examples/kafka/kafka_producer.py`
+1. Configure `pointstorm/examples/kafka/run_kafka.py`
+2. Run `python3 pointstorm/examples/kafka/run_kafka.py`
+3. Run `python3 pointstorm/examples/kafka/kafka_producer.py`
